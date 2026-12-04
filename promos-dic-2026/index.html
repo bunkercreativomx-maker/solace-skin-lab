@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>December Specials · Solace Skin Lab Med Spa</title>
+<meta name="description" content="December specials at Solace Skin Lab Med Spa, Cielo Vista Mall, El Paso TX.">
+<meta property="og:title" content="December Specials · Solace Skin Lab Med Spa">
+<meta property="og:description" content="Facial $59.99 + a free product · Tuesday 2x1: 2 facials for $54.99 + a free product">
+<meta property="og:image" content="https://bunkercreativomx-maker.github.io/solace-skin-lab/promos-dic-2026/tuesday-en.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#100d0b;--card:#1a1512;--line:#3a2f26;--gold:#c9a25e;--gold2:#e2c48a;--text:#f3ece2;--muted:#b9ab98}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-family:"Cormorant Garamond",serif;font-size:1.35rem;letter-spacing:.04em}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--muted);padding:7px 14px;font:600 .8rem Inter;cursor:pointer}
+.lang button.on{background:var(--gold);color:#100d0b}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.4rem,7vw,4rem);line-height:1.05;margin:42px 0 8px;color:var(--gold2)}
+.sub{color:var(--muted);margin:0 0 34px;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.card.sq img{aspect-ratio:1/1}
+.body{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.card h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.7rem;margin:0;line-height:1.15}
+.price{font-family:"Cormorant Garamond",serif;font-size:3rem;color:var(--gold2);line-height:1;margin:6px 0 0}
+.price small{font-family:Inter;font-size:.85rem;color:var(--muted);margin-left:6px}
+.card ul{margin:6px 0 0;padding-left:18px;color:var(--muted)}
+.card li{margin:3px 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none}
+.btn.p{background:var(--gold);color:#100d0b}
+.btn.s{border:1px solid var(--gold);color:var(--gold2)}
+.btn:hover{filter:brightness(1.1)}
+.fine{color:var(--muted);font-size:.8rem;margin-top:28px}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+footer a{color:var(--gold2)}
+[data-es]{display:none}
+html[lang=es] [data-en]{display:none}
+html[lang=es] [data-es]{display:revert}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">Solace Skin Lab Med Spa</div>
+  <div class="lang"><button id="b-en" class="on" onclick="setLang('en')">EN</button><button id="b-es" onclick="setLang('es')">ES</button></div>
+</header>
+
+<h1><span data-en>December Specials</span><span data-es>Promociones de diciembre</span></h1>
+<p class="sub"><span data-en>Glowing skin for the holidays. Book by message or phone.</span><span data-es>Piel radiante para las fiestas. Agenda por mensaje o por teléfono.</span></p>
+
+<div class="grid">
+  <article class="card">
+    <img src="facial.webp" alt="Facial at Solace Skin Lab" loading="lazy">
+    <div class="body">
+      <span class="tag"><span data-en>Any day</span><span data-es>Cualquier día</span></span>
+      <h2><span data-en>Facial + a FREE product</span><span data-es>Facial + producto GRATIS</span></h2>
+      <p class="price">$59.99</p>
+      <ul>
+        <li><span data-en>Personalized facial</span><span data-es>Facial personalizado</span></li>
+        <li><span data-en>Take home a skincare product, on us</span><span data-es>Te llevas un producto para tu piel, de regalo</span></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="card sq">
+    <img id="tue-img" src="tuesday-en.webp" alt="Tuesday 2x1 facials" loading="lazy">
+    <div class="body">
+      <span class="tag"><span data-en>Tuesdays only</span><span data-es>Solo martes</span></span>
+      <h2><span data-en>2x1: two facials + a FREE product</span><span data-es>2x1: dos faciales + producto GRATIS</span></h2>
+      <p class="price">$54.99 <small><span data-en>for both</span><span data-es>por las dos</span></small></p>
+      <ul>
+        <li><span data-en>Bring your friend: one facial each</span><span data-es>Invita a tu amiga: un facial para cada una</span></li>
+        <li><span data-en>Plus a free skincare product</span><span data-es>Más un producto de regalo</span></li>
+      </ul>
+    </div>
+  </article>
+</div>
+
+<div class="cta">
+  <a class="btn p" href="https://m.me/786726321188185" target="_blank" rel="noopener"><span data-en>Message us to book</span><span data-es>Mándanos mensaje para agendar</span></a>
+  <a class="btn s" href="tel:+19152092060"><span data-en>Call (915) 209-2060</span><span data-es>Llama al (915) 209-2060</span></a>
+  <a class="btn s" href="https://solaceskinlab.com/book" target="_blank" rel="noopener"><span data-en>Book online</span><span data-es>Agenda en línea</span></a>
+</div>
+
+<p class="fine"><span data-en>Prices in USD. December 2026 specials. Tuesday 2x1 = two facials booked together on a Tuesday.</span><span data-es>Precios en USD. Promociones de diciembre 2026. 2x1 de martes = dos faciales agendados juntos en martes.</span></p>
+
+<footer>
+  Solace Skin Lab Med Spa · 8401 Gateway Blvd W, Suite C · Cielo Vista Mall, El Paso TX 79925 · <a href="tel:+19152092060">(915) 209-2060</a> · <a href="https://solaceskinlab.com">solaceskinlab.com</a>
+</footer>
+</div>
+<script>
+function setLang(l){document.documentElement.lang=l;document.getElementById('b-en').classList.toggle('on',l==='en');document.getElementById('b-es').classList.toggle('on',l==='es');document.getElementById('tue-img').src='tuesday-'+l+'.webp';try{localStorage.setItem('solace-lang',l)}catch(e){}}
+(function(){var q=new URLSearchParams(location.search).get('lang');var s=null;try{s=localStorage.getItem('solace-lang')}catch(e){}var l=q||s||((navigator.language||'').toLowerCase().startsWith('es')?'es':'en');if(l==='es')setLang('es')})();
+</script>
+</body>
+</html>
