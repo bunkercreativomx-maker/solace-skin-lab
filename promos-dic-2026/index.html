@@ -6,7 +6,7 @@
 <title>December Specials · Solace Skin Lab Med Spa</title>
 <meta name="description" content="December specials at Solace Skin Lab Med Spa, Cielo Vista Mall, El Paso TX.">
 <meta property="og:title" content="December Specials · Solace Skin Lab Med Spa">
-<meta property="og:description" content="Facial $59.99 + a free product · Tuesday 2x1: 2 facials for $54.99 + a free product">
+<meta property="og:description" content="Facial $59.99 + a free product · Tuesday 2x1: 2 facials for $54.99 + a free product · Lip filler from $550">
 <meta property="og:image" content="https://bunkercreativomx-maker.github.io/solace-skin-lab/promos-dic-2026/tuesday-en.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -82,6 +82,20 @@ html[lang=es] [data-es]{display:revert}
       </ul>
     </div>
   </article>
+
+  <article class="card sq">
+    <img id="lip-img" src="lip-en.webp" alt="Natural-looking lip filler" loading="lazy">
+    <div class="body">
+      <span class="tag"><span data-en>Lip filler · 18+</span><span data-es>Lip filler · 18+</span></span>
+      <h2><span data-en>Natural-looking lips</span><span data-es>Labios naturales, como los tuyos</span></h2>
+      <p class="price"><small style="margin:0 6px 0 0"><span data-en>from</span><span data-es>desde</span></small>$550</p>
+      <ul>
+        <li><span data-en>1 ml from $550</span><span data-es>1 ml desde $550</span></li>
+        <li><span data-en>Premium line: 0.55 ml $750 · 1 ml $850</span><span data-es>Línea premium: 0.55 ml $750 · 1 ml $850</span></li>
+        <li><span data-en>It starts with a consultation</span><span data-es>Todo empieza con una consulta</span></li>
+      </ul>
+    </div>
+  </article>
 </div>
 
 <div class="cta">
@@ -90,14 +104,14 @@ html[lang=es] [data-es]{display:revert}
   <a class="btn s" href="https://solaceskinlab.com/book" target="_blank" rel="noopener"><span data-en>Book online</span><span data-es>Agenda en línea</span></a>
 </div>
 
-<p class="fine"><span data-en>Prices in USD. December 2026 specials. Tuesday 2x1 = two facials booked together on a Tuesday.</span><span data-es>Precios en USD. Promociones de diciembre 2026. 2x1 de martes = dos faciales agendados juntos en martes.</span></p>
+<p class="fine"><span data-en>Prices in USD. December 2026 specials. Tuesday 2x1 = two facials booked together on a Tuesday. Lip filler for adults 18+; final price depends on the product and amount chosen at your consultation.</span><span data-es>Precios en USD. Promociones de diciembre 2026. 2x1 de martes = dos faciales agendados juntos en martes. Lip filler solo mayores de 18; el precio final depende del producto y la cantidad que elijas en tu consulta.</span></p>
 
 <footer>
   Solace Skin Lab Med Spa · 8401 Gateway Blvd W, Suite C · Cielo Vista Mall, El Paso TX 79925 · <a href="tel:+19152092060">(915) 209-2060</a> · <a href="https://solaceskinlab.com">solaceskinlab.com</a>
 </footer>
 </div>
 <script>
-function setLang(l){document.documentElement.lang=l;document.getElementById('b-en').classList.toggle('on',l==='en');document.getElementById('b-es').classList.toggle('on',l==='es');document.getElementById('tue-img').src='tuesday-'+l+'.webp';try{localStorage.setItem('solace-lang',l)}catch(e){}}
+function setLang(l){document.documentElement.lang=l;document.getElementById('b-en').classList.toggle('on',l==='en');document.getElementById('b-es').classList.toggle('on',l==='es');document.getElementById('tue-img').src='tuesday-'+l+'.webp';document.getElementById('lip-img').src='lip-'+l+'.webp';try{localStorage.setItem('solace-lang',l)}catch(e){}}
 (function(){var q=new URLSearchParams(location.search).get('lang');var s=null;try{s=localStorage.getItem('solace-lang')}catch(e){}var l=q||s||((navigator.language||'').toLowerCase().startsWith('es')?'es':'en');if(l==='es')setLang('es')})();
 </script>
 </body>
